@@ -1,0 +1,29 @@
+<!--<input type="number" id="numberInput" placeholder="Enter a number" />
+
+input — creates a user-editable control.
+
+type="number" — tells the browser this is numeric input. On mobile it shows a numeric keyboard and the browser will try to enforce numeric input (but .value is still a string).
+
+id="numberInput" — unique identifier in the DOM. Use document.getElementById('numberInput') in JS to access this element.
+
+placeholder="Enter a number" — text shown when the field is empty (not the value).
+
+the trailing / is optional in HTML5; it’s allowed but not required.
+
+<button onclick="enter()">Enter</button>
+
+button — clickable element. Its visible text is Enter.
+
+onclick="enter()" — an inline event handler. When the button is clicked the browser calls the global function enter().-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>input button</title>
+</head>
+<body>
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <button>Enter</button>
+</body>
+</html>
